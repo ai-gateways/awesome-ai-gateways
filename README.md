@@ -147,6 +147,7 @@ Hosted APIs for many models behind one key, and routers that pick a model for ea
 - [TeamoRouter](https://teamorouter.com/docs/api-integration) - Hosted API that serves Claude, GPT, Gemini, DeepSeek, and other models through one API key, with OpenAI-compatible, Anthropic Messages, and Gemini native endpoints on the same host, billed per token from a prepaid balance (`Proprietary`).
 - [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) - Policy-driven router from the vLLM project that selects or combines models for each call across local, private, and cloud backends (`Apache-2.0`, `Go`).
 - [Weave Router](https://github.com/weave-os/router) - Proxy that picks a model for each request from the models you enable, accepts Anthropic, OpenAI, and Gemini API formats, and installs into coding agents such as Claude Code, Codex, and Copilot (`Apache-2.0`, `Go`).
+- [Xiaochen AI Relay](https://api.208314.xyz) - Hosted OpenAI-compatible relay at https://api.208314.xyz/v1 that serves DeepSeek, GLM, and Kimi models behind one key, with email sign-up, no invitation code, and pay-as-you-go per-token billing at published group rates (`Proprietary`).
 
 ## Inference Gateways
 
