@@ -146,6 +146,7 @@ Hosted APIs for many models behind one key, and routers that pick a model for ea
 - [Standard Compute](https://docs.standardcompute.com) - Hosted router for coding agents that serves OpenAI and Anthropic clients from one key, picks a model for each request unless one is pinned, and sells monthly plans with a fixed compute budget, returning HTTP 402 once it is used (`Proprietary`).
 - [TeamoRouter](https://teamorouter.com/docs/api-integration) - Hosted API that serves Claude, GPT, Gemini, DeepSeek, and other models through one API key, with OpenAI-compatible, Anthropic Messages, and Gemini native endpoints on the same host, billed per token from a prepaid balance (`Proprietary`).
 - [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) - Policy-driven router from the vLLM project that selects or combines models for each call across local, private, and cloud backends (`Apache-2.0`, `Go`).
+- [WAMO](https://aiwmh.com/docs) - Hosted gateway for multiple AI models through an OpenAI-compatible API, with API-key authentication, model discovery, and Chat Completions (`Proprietary`).
 - [Weave Router](https://github.com/weave-os/router) - Proxy that picks a model for each request from the models you enable, accepts Anthropic, OpenAI, and Gemini API formats, and installs into coding agents such as Claude Code, Codex, and Copilot (`Apache-2.0`, `Go`).
 
 ## Inference Gateways
