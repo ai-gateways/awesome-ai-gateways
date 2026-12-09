@@ -43,6 +43,7 @@ Gateways built for model traffic: one API in front of many providers, with routi
 - [Traceloop Hub](https://github.com/traceloop/hub) - LLM gateway that exposes an OpenAI-compatible API over OpenAI, Anthropic, Azure OpenAI, Vertex AI, and Bedrock and records every call as OpenTelemetry traces (`Apache-2.0`, `Rust`).
 - [TrueFoundry AI Gateway](https://www.truefoundry.com/ai-gateway) - Enterprise gateway for hundreds of models with unified governance and real-time observability, offered alongside TrueFoundry's MCP gateway and agent gateway (`Proprietary`).
 - [Vidai Control Room](https://vidaicontrol.com/platform/) - Gateway that runs inside your own network and applies budgets, personal-data masking and region rules to every call from OpenAI, Anthropic and Gemini SDKs, with audit records and a free Community edition (`Proprietary`).
+- [OLEG x402 Pay-Per-Call & MCP Tool Gateway](https://x402.fored.id) - 220 deterministic security, compliance, and LLM token-cost budget audit tools served via HTTP 402 (Base USDC) and Streamable HTTP MCP ([/mcp](https://x402.fored.id/mcp), [docs](https://fored.id/audit)).
 
 ## MCP Gateways
 
