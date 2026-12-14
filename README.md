@@ -105,6 +105,7 @@ AI gateways offered as part of a cloud, data, or developer platform.
 
 Hosted APIs for many models behind one key, and routers that pick a model for each request.
 
+- [01gate](https://01gate.com/) - Hosted multi-model gateway serving 20 models from OpenAI, Anthropic, Google, xAI, DeepSeek, Zhipu, Qwen, and StepFun behind one key, with OpenAI Chat Completions, OpenAI Responses, and Anthropic Messages endpoints and pay-as-you-go token billing (`Proprietary`).
 - [11book](https://11book.ai/docs/api) - Hosted OpenAI-compatible API relay with Chat Completions and Responses endpoints, API-key authentication, prepaid USD billing, and per-request token and cost records (`Proprietary`).
 - [Amazon Bedrock Intelligent Prompt Routing](https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-routing.html#prompt-routing-works) - Serverless Bedrock endpoint that routes each request between models in the same family based on predicted response quality (`Proprietary`).
 - [AnyAPI.ai](https://anyapi.ai) - Hosted API for 400+ models behind one OpenAI-compatible API, with routes that pick a model by latency and fall back to another, and pay-as-you-go per-token pricing across providers (`Proprietary`).
