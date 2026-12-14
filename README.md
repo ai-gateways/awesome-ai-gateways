@@ -148,6 +148,8 @@ Hosted APIs for many models behind one key, and routers that pick a model for ea
 - [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) - Policy-driven router from the vLLM project that selects or combines models for each call across local, private, and cloud backends (`Apache-2.0`, `Go`).
 - [Weave Router](https://github.com/weave-os/router) - Proxy that picks a model for each request from the models you enable, accepts Anthropic, OpenAI, and Gemini API formats, and installs into coding agents such as Claude Code, Codex, and Copilot (`Apache-2.0`, `Go`).
 
+- [YisamaAPI](https://api.yisama.asia/pricing) - Hosted gateway for GPT, Claude, and DeepSeek models with pricing by model and access group (`Proprietary`).
+
 ## Inference Gateways
 
 Gateways and routers for self-hosted model serving on Kubernetes, which route on model server state such as queue depth and prefix cache.
