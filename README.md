@@ -190,6 +190,7 @@ Vendor-neutral guides from the [AI Gateways](https://github.com/ai-gateways#star
 
 - [Awesome A2A](https://github.com/ai-boost/awesome-a2a) - Agent2Agent protocol agents, tools, servers, and clients.
 - [Awesome AI Agents](https://github.com/e2b-dev/awesome-ai-agents) - Autonomous AI agents and agent frameworks.
+- [Awesome Free LLM APIs](https://github.com/mnfst/awesome-free-llm-apis) - List of LLM APIs with a permanent free tier for text inference, where most providers offer an OpenAI-compatible endpoint.
 - [Awesome LLMOps](https://github.com/tensorchord/Awesome-LLMOps) - Tools for running LLMs in production.
 - [Awesome MCP Gateways](https://github.com/e2b-dev/awesome-mcp-gateways) - Open source and commercial MCP gateways.
 - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - Model Context Protocol servers.
