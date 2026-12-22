@@ -74,6 +74,7 @@ Gateways for agent-to-agent (A2A) traffic and agent egress. Archestra, ContextFo
 - [Amazon Bedrock AgentCore Gateway](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/gateway.html#gateway-core-concepts-connectivity-layer) - Managed AWS entry point for agent traffic that turns APIs and Lambda functions into MCP tools, fronts other agents including A2A traffic, and routes inference across model providers (`Proprietary`).
 - [Google Cloud Agent Gateway](https://docs.cloud.google.com/gemini-enterprise-agent-platform/govern/gateways/agent-gateway-overview#core-governance-components) - Enforcement point in the Gemini Enterprise Agent Platform that applies access policies, mTLS, agent identities, and MCP security to agent-to-agent and agent-to-tool traffic (`Proprietary`).
 - [Solo Enterprise for agentgateway](https://www.solo.io/products/agentgateway) - Commercial agentgateway offering from Solo.io for LLM, MCP, and inference traffic, with centralized provider key storage, enterprise IAM integration, and token-based rate limits (`Proprietary`).
+- [TxGuard](https://github.com/idioma/txguard) - Pre-sign transaction, token honeypot, and EIP-712/ERC-4337/EIP-7702 security policy gateway for Web3 AI agents across 10 EVM chains + Solana (MCP, A2A, REST, x402).
 
 ## API Gateways with AI Features
 
