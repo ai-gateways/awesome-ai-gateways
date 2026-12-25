@@ -23,6 +23,7 @@ Each software entry ends with its license and, for open source projects, its mai
 
 Gateways built for model traffic: one API in front of many providers, with routing, failover, keys, budgets, and logging.
 
+- [9RouterX](https://github.com/yanstd888/9routerx) - Self-hosted gateway in one Go binary that puts one endpoint in front of many model providers, with automatic failover and per-key budgets (`MIT`, `Go`).
 - [Agent Router](https://github.com/theagentrouter/agent-router) - Gateway built on Envoy Gateway that gives applications one OpenAI-compatible API for hosted models, self-hosted inference, and MCP servers, formerly Envoy AI Gateway and now an Agentic AI Foundation project (`Apache-2.0`, `Go`).
 - [AISIX](https://github.com/api7/aisix) - Single static binary from the creators of Apache APISIX that puts one OpenAI-compatible API in front of LLM providers and routes, secures, caches, and observes LLM and agent traffic (`Apache-2.0`, `Rust`).
 - [BaseLLM](https://llm.baseinteractive.com.tr/en/docs/overview) - Self-hosted gateway with one OpenAI-compatible endpoint for every LLM provider, per-project limits and USD budgets, secret scanning, personal data masking, prompt injection detection and a tamper-evident audit log exported to SIEM (`Proprietary`).
