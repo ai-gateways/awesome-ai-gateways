@@ -48,6 +48,7 @@ Gateways built for model traffic: one API in front of many providers, with routi
 
 Gateways that put many MCP servers behind one endpoint and add authentication, tool filtering, and audit logs. agentgateway, Bifrost, Kong Gateway, and LiteLLM, listed in other sections, also handle MCP traffic.
 
+- [AllowOnly](https://www.allowonly.com) - Hosted MCP privacy gateway that connects everyday apps through a single OAuth-backed Streamable HTTP endpoint with scoped read actions, field limits, and outbound privacy filtering (`Proprietary`).
 - [Archestra](https://github.com/archestra-ai/archestra) - Platform with an MCP gateway using OAuth and on-behalf-of authentication, an LLM gateway, an A2A gateway, an MCP registry, SSO, RBAC, and guardrails (`AGPL-3.0`, `TypeScript`).
 - [ContextForge](https://github.com/IBM/mcp-context-forge) - IBM registry and proxy that federates MCP servers, A2A agents, and REST or gRPC APIs into one endpoint with central governance, discovery, and observability (`Apache-2.0`, `Python`).
 - [Docker MCP Gateway](https://github.com/docker/mcp-gateway) - Docker CLI plugin behind the MCP Toolkit in Docker Desktop that runs and deploys MCP servers from the Docker MCP Catalog and serves them to clients through one gateway (`MIT`, `Go`).
