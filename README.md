@@ -42,6 +42,7 @@ Gateways built for model traffic: one API in front of many providers, with routi
 - [Teapot Router](https://teapotrouter.com) - Hosted gateway for coding agents that speaks the Anthropic and OpenAI protocols on one key, with per-request cost, token, and duration records, retries across multiple upstream channels, and prepaid credit that never expires (`Proprietary`).
 - [Traceloop Hub](https://github.com/traceloop/hub) - LLM gateway that exposes an OpenAI-compatible API over OpenAI, Anthropic, Azure OpenAI, Vertex AI, and Bedrock and records every call as OpenTelemetry traces (`Apache-2.0`, `Rust`).
 - [TrueFoundry AI Gateway](https://www.truefoundry.com/ai-gateway) - Enterprise gateway for hundreds of models with unified governance and real-time observability, offered alongside TrueFoundry's MCP gateway and agent gateway (`Proprietary`).
+- [Verdictan](https://verdictan.com/docs/intro/) - Self-hosted gateway that applies policy to AI requests, routes them to configured providers, sets budgets, and records each decision (`Proprietary`).
 - [Vidai Control Room](https://vidaicontrol.com/platform/) - Gateway that runs inside your own network and applies budgets, personal-data masking and region rules to every call from OpenAI, Anthropic and Gemini SDKs, with audit records and a free Community edition (`Proprietary`).
 
 ## MCP Gateways
